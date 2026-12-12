@@ -133,6 +133,10 @@ Hi! I'm Hassan, an Artificial Intelligence student and mathematics enthusiast. I
   </tr>
   <tr>
     <td align="center" width="96" valign="top">
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL" /><br/>
+      <sub><b>SQL</b></sub>
+    </td>
+    <td align="center" width="96" valign="top">
       <img src="https://skillicons.dev/icons?i=latex" width="48" height="48" alt="LaTeX" /><br/>
       <sub><b>LaTeX</b></sub>
     </td>
@@ -245,6 +249,10 @@ Hi! I'm Hassan, an Artificial Intelligence student and mathematics enthusiast. I
     <td align="center" width="96" valign="top">
       <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" /><br/>
       <sub><b>Firebase</b></sub>
+    </td>
+    <td align="center" width="96" valign="top">
+      <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br/>
+      <sub><b>AWS</b></sub>
     </td>
     <td align="center" width="96" valign="top">
       <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" /><br/>
